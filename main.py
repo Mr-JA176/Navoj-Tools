@@ -7,7 +7,7 @@ Pilih salah satu
 2.MEDIATEK TOOLS
 3.QUALCOMM TOOLS
 4.SPD/UNISOC TOOLS
-
+5.DFU MODE
 '''))
 
 
