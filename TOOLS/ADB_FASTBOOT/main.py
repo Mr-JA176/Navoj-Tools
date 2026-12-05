@@ -1,1 +1,1 @@
-print("ADB GAS")
+print("siap")
